@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/header.svg" width="100%" alt="Myles Math Research">
 
-<p align="center"><a href="https://github.com/Myles-Li">Myles Li</a> 的个人数学项目 · <a href="https://github.com/Myles-Math-Research/.github/blob/main/profile/README.md">English</a></p>
+<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md">Myles Li</a> 的个人数学项目 · <a href="https://github.com/Myles-Math-Research">English</a></p>
 
 ## 代数复杂性
 
