@@ -24,6 +24,9 @@ Why does 4 × 4 matrix multiplication over the rationals or complex numbers requ
 With only five multiplications, how flat can a polynomial be at both endpoints?<br>
 <a href="https://github.com/Myles-Math-Research/mf01-five-products" title="Five products and endpoint flatness"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf" title="Five products and endpoint flatness · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean" title="Five products and endpoint flatness · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:matrix:start -->
+<!-- projects:auto:matrix:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-xs.svg">
@@ -44,6 +47,9 @@ Why does transposing a 5 × 5 Loopover board take exactly 27 slides?<br>
 How does finding a solution compare with proving that no shorter one exists?<br>
 <a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity" title="Proving a puzzle solution is shortest"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf" title="Proving a puzzle solution is shortest · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean" title="Proving a puzzle solution is shortest · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:puzzles:start -->
+<!-- projects:auto:puzzles:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-xs.svg">
@@ -57,6 +63,12 @@ How does finding a solution compare with proving that no shorter one exists?<br>
 
 With 13 distinct points in the plane, what’s the largest number of circles that each pass through exactly four of them?<br>
 <a href="https://github.com/Myles-Math-Research/four-point-circles-13" title="Four-point circles among 13 points"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf" title="Four-point circles among 13 points · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean" title="Four-point circles among 13 points · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<!-- projects:auto:geometry:start -->
+<!-- projects:auto:geometry:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > I work on these projects with AI assistants. Each Lean link opens a proof file. The project notes explain which results Lean has checked.
 

@@ -24,6 +24,9 @@
 只用五次乘法，多项式在两个端点能有多平坦？<br>
 <a href="https://github.com/Myles-Math-Research/mf01-five-products" title="五次乘法与多项式端点平坦度"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf" title="五次乘法与多项式端点平坦度 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean" title="五次乘法与多项式端点平坦度 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:matrix:start -->
+<!-- projects:auto:matrix:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh-xs.svg">
@@ -44,6 +47,9 @@
 找到一种解法和证明它最短，难度相差多少？<br>
 <a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity" title="证明拼图解法最短的难度"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf" title="证明拼图解法最短的难度 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean" title="证明拼图解法最短的难度 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:puzzles:start -->
+<!-- projects:auto:puzzles:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh-xs.svg">
@@ -57,6 +63,12 @@
 
 在平面上放 13 个不同的点，最多能画出多少个恰好经过其中 4 个点的圆？<br>
 <a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/README.zh.md" title="13 个点与四点圆"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf" title="13 个点与四点圆 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean" title="13 个点与四点圆 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<!-- projects:auto:geometry:start -->
+<!-- projects:auto:geometry:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。
 
