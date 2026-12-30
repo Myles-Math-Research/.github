@@ -5,6 +5,21 @@
 Can I save one multiplication in a matrix product, or one move in a puzzle? What interests me most is how to prove that the last step really is necessary.
 
 <!-- projects:auto:start -->
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en.svg" alt="New projects">
+</picture>
+
+Two independent edges deleted from a complete bipartite graph<br>
+<a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/M2.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:end -->
 
 <picture>
