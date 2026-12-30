@@ -21,4 +21,9 @@
 - 找到一种解法和证明它最短，难度相差多少？<br>
   [puzzle-distance-complexity](https://github.com/Myles-Math-Research/puzzle-distance-complexity) · [PDF](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean)
 
+## 离散几何
+
+- 平面上放 13 个不同的点，最多能画出多少个恰好经过其中四点的圆？<br>
+  [four-point-circles-13](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/README.zh.md) · [PDF](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean)
+
 <p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh#projects">查看全部项目</a></p>

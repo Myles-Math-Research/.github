@@ -21,4 +21,9 @@
 - How does finding a solution compare with proving that no shorter one exists?<br>
   [puzzle-distance-complexity](https://github.com/Myles-Math-Research/puzzle-distance-complexity) · [PDF](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean)
 
+## Discrete geometry
+
+- How many circles can pass through exactly four of thirteen points in the plane?<br>
+  [four-point-circles-13](https://github.com/Myles-Math-Research/four-point-circles-13) · [PDF](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean)
+
 <p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html#projects">Explore all projects</a></p>
