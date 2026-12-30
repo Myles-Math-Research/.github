@@ -8,8 +8,12 @@ Can I save one multiplication in a matrix product, or one move in a puzzle? What
 <!-- projects:auto:end -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en.svg" alt="Algebra">
 </picture>
@@ -21,8 +25,12 @@ With only five multiplications, how flat can a polynomial be at both endpoints?<
 <a href="https://github.com/Myles-Math-Research/mf01-five-products" title="Five products and endpoint flatness"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf" title="Five products and endpoint flatness · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean" title="Five products and endpoint flatness · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en.svg" alt="Puzzles">
 </picture>
@@ -37,8 +45,12 @@ How does finding a solution compare with proving that no shorter one exists?<br>
 <a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity" title="Proving a puzzle solution is shortest"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf" title="Proving a puzzle solution is shortest · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean" title="Proving a puzzle solution is shortest · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en.svg" alt="Geometry">
 </picture>
