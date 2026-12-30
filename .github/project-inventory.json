@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-30",
+  "distinct_svg_files": 35,
+  "eligible_public_projects": 6,
+  "invalid_or_missing_images": [],
+  "language_mismatches": 0,
+  "next_review_from": "2027-01-27",
+  "owner": "Myles-Math-Research",
+  "profiles": {
+    "en": {
+      "automatically_listed": 0,
+      "links_outside_current_listing": 0,
+      "listed_projects": 6,
+      "missing_public_projects": [],
+      "referenced_svg_files": 19,
+      "sha256": "0e01a15053a8bedf45ea22d4b7ded8d1df185bf7df675fe45436666ee2ccc8b8"
+    },
+    "zh": {
+      "automatically_listed": 0,
+      "links_outside_current_listing": 0,
+      "listed_projects": 6,
+      "missing_public_projects": [],
+      "referenced_svg_files": 19,
+      "sha256": "1adfd6b2ce0954477144a38814c238a808877685de0b169da9f0c3b9bef2710c"
+    }
+  },
+  "status": "ok",
+  "version": 1
+}
