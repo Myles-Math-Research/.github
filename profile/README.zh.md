@@ -1,29 +1,51 @@
 <img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/header.svg" width="100%" alt="Myles Math Research">
 
-<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md">Myles Li</a> 的个人数学项目 · <a href="https://github.com/Myles-Math-Research">English</a></p>
+<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md" title="Myles Li"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/by-zh.svg" height="34" alt="Myles Li 的个人研究"></a><a href="https://github.com/Myles-Math-Research" title="English"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/switch-zh.svg" height="34" alt="English"></a></p>
 
-## 代数复杂性
+做矩阵乘法，能不能少乘一次？解拼图，能不能少走一步？我更想知道的是，怎么证明这一步真的省不掉。
 
-- 在有理数或复数上，为什么 4×4 矩阵乘法至少需要 41 次双线性乘法？<br>
-  [matmul-4x4-rank-41](https://github.com/Myles-Math-Research/matmul-4x4-rank-41) · [PDF](https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/rank-41.pdf) · [Lean](https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/lean/Lower41.lean)
+<!-- projects:auto:start -->
+<!-- projects:auto:end -->
 
-- 只用五次乘法，多项式在两个端点能有多平坦？<br>
-  [mf01-five-products](https://github.com/Myles-Math-Research/mf01-five-products) · [PDF](https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf) · [Lean](https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-zh-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-zh-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-zh.svg" alt="代数">
+</picture>
 
-## 组合谜题与计算复杂性
+在有理数或复数上，为什么 4×4 矩阵乘法至少需要 41 次双线性乘法？<br>
+<a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41" title="4×4 矩阵乘法的秩下界"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/rank-41.pdf" title="4×4 矩阵乘法的秩下界 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/lean/Lower41.lean" title="4×4 矩阵乘法的秩下界 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- 4×4 Loopover 不换手，最难的局面需要多少步？<br>
-  [loopover-nrg-4x4](https://github.com/Myles-Math-Research/loopover-nrg-4x4) · [PDF](https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean)
+只用五次乘法，多项式在两个端点能有多平坦？<br>
+<a href="https://github.com/Myles-Math-Research/mf01-five-products" title="五次乘法与多项式端点平坦度"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf" title="五次乘法与多项式端点平坦度 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean" title="五次乘法与多项式端点平坦度 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- 把 5×5 Loopover 棋盘转置，为什么恰好需要 27 步？<br>
-  [loopover-5x5](https://github.com/Myles-Math-Research/loopover-5x5) · [PDF](https://github.com/Myles-Math-Research/loopover-5x5/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/loopover-5x5/blob/main/verification/Products.lean)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-zh.svg" alt="拼图与最短解">
+</picture>
 
-- 找到一种解法和证明它最短，难度相差多少？<br>
-  [puzzle-distance-complexity](https://github.com/Myles-Math-Research/puzzle-distance-complexity) · [PDF](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean)
+4×4 Loopover 不换手，最难的局面需要多少步？<br>
+<a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4" title="不换手的 4×4 Loopover"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf" title="不换手的 4×4 Loopover · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean" title="不换手的 4×4 Loopover · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-## 离散几何
+把 5×5 Loopover 棋盘转置，为什么恰好需要 27 步？<br>
+<a href="https://github.com/Myles-Math-Research/loopover-5x5" title="5×5 Loopover 棋盘转置"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/manuscript/paper.pdf" title="5×5 Loopover 棋盘转置 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/verification/Products.lean" title="5×5 Loopover 棋盘转置 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- 平面上放 13 个不同的点，最多能画出多少个恰好经过其中四点的圆？<br>
-  [four-point-circles-13](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/README.zh.md) · [PDF](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean)
+找到一种解法和证明它最短，难度相差多少？<br>
+<a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity" title="证明拼图解法最短的难度"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf" title="证明拼图解法最短的难度 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean" title="证明拼图解法最短的难度 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh#projects">查看全部项目</a></p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-zh.svg" alt="离散几何">
+</picture>
+
+在平面上放 13 个不同的点，最多能画出多少个恰好经过其中 4 个点的圆？<br>
+<a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/README.zh.md" title="13 个点与四点圆"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf" title="13 个点与四点圆 · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean" title="13 个点与四点圆 · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+> 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。
+
+<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh#projects" title="打开项目星图"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/atlas-zh.svg" height="34" alt="打开项目星图"></a></p>

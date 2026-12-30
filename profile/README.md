@@ -1,29 +1,51 @@
 <img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/header.svg" width="100%" alt="Myles Math Research">
 
-<p align="center">Mathematics projects by <a href="https://github.com/Myles-Li">Myles Li</a> · <a href="https://github.com/Myles-Math-Research/.github/blob/main/profile/README.zh.md">中文</a></p>
+<p align="center"><a href="https://github.com/Myles-Li" title="Myles Li"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/by-en.svg" height="34" alt="Research by Myles Li"></a><a href="https://github.com/Myles-Math-Research/.github/blob/main/profile/README.zh.md" title="中文"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/switch-en.svg" height="34" alt="中文"></a></p>
 
-## Algebraic complexity
+Can I save one multiplication in a matrix product, or one move in a puzzle? What interests me most is how to prove that the last step really is necessary.
 
-- Why does 4 × 4 matrix multiplication over the rationals or complex numbers require at least 41 bilinear products?<br>
-  [matmul-4x4-rank-41](https://github.com/Myles-Math-Research/matmul-4x4-rank-41) · [PDF](https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/rank-41.pdf) · [Lean](https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/lean/Lower41.lean)
+<!-- projects:auto:start -->
+<!-- projects:auto:end -->
 
-- With only five multiplications, how flat can a polynomial be at both endpoints?<br>
-  [mf01-five-products](https://github.com/Myles-Math-Research/mf01-five-products) · [PDF](https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf) · [Lean](https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/matrix-en.svg" alt="Algebra">
+</picture>
 
-## Combinatorial puzzles and computational complexity
+Why does 4 × 4 matrix multiplication over the rationals or complex numbers require at least 41 bilinear products?<br>
+<a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41" title="A rank lower bound for 4×4 matrix multiplication"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/rank-41.pdf" title="A rank lower bound for 4×4 matrix multiplication · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/lean/Lower41.lean" title="A rank lower bound for 4×4 matrix multiplication · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- Without changing grip, how many moves does the hardest 4 × 4 Loopover board take?<br>
-  [loopover-nrg-4x4](https://github.com/Myles-Math-Research/loopover-nrg-4x4) · [PDF](https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean)
+With only five multiplications, how flat can a polynomial be at both endpoints?<br>
+<a href="https://github.com/Myles-Math-Research/mf01-five-products" title="Five products and endpoint flatness"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf" title="Five products and endpoint flatness · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean" title="Five products and endpoint flatness · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- Why does transposing a 5 × 5 Loopover board take exactly 27 slides?<br>
-  [loopover-5x5](https://github.com/Myles-Math-Research/loopover-5x5) · [PDF](https://github.com/Myles-Math-Research/loopover-5x5/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/loopover-5x5/blob/main/verification/Products.lean)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/puzzles-en.svg" alt="Puzzles">
+</picture>
 
-- How does finding a solution compare with proving that no shorter one exists?<br>
-  [puzzle-distance-complexity](https://github.com/Myles-Math-Research/puzzle-distance-complexity) · [PDF](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean)
+Without changing grip, how many moves does the hardest 4 × 4 Loopover board take?<br>
+<a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4" title="4×4 Loopover without regrips"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf" title="4×4 Loopover without regrips · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean" title="4×4 Loopover without regrips · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-## Discrete geometry
+Why does transposing a 5 × 5 Loopover board take exactly 27 slides?<br>
+<a href="https://github.com/Myles-Math-Research/loopover-5x5" title="Transposing a 5×5 Loopover board"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/manuscript/paper.pdf" title="Transposing a 5×5 Loopover board · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/verification/Products.lean" title="Transposing a 5×5 Loopover board · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-- How many circles can pass through exactly four of thirteen points in the plane?<br>
-  [four-point-circles-13](https://github.com/Myles-Math-Research/four-point-circles-13) · [PDF](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean)
+How does finding a solution compare with proving that no shorter one exists?<br>
+<a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity" title="Proving a puzzle solution is shortest"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/paper-grid/paper.pdf" title="Proving a puzzle solution is shortest · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/puzzle-distance-complexity/blob/main/slider/GridRealOpt.lean" title="Proving a puzzle solution is shortest · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html#projects">Explore all projects</a></p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/geometry-en.svg" alt="Geometry">
+</picture>
+
+With 13 distinct points in the plane, what’s the largest number of circles that each pass through exactly four of them?<br>
+<a href="https://github.com/Myles-Math-Research/four-point-circles-13" title="Four-point circles among 13 points"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf" title="Four-point circles among 13 points · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean" title="Four-point circles among 13 points · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+> I work on these projects with AI assistants. Each Lean link opens a proof file. The project notes explain which results Lean has checked.
+
+<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html#projects" title="Open the project atlas"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/atlas-en.svg" height="34" alt="Open the project atlas"></a></p>
