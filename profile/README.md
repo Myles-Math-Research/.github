@@ -17,17 +17,20 @@ Can I save one multiplication in a matrix product, or one move in a puzzle? What
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en.svg" alt="New projects">
 </picture>
 
+Dynamical systems&ensp;·&ensp;The period of the floating hexagon decreases strictly with energy. A random triangle gives its return time and edge turn. Lean 4 proofs.<br>
+<a href="https://github.com/Myles-Math-Research/floating-hexagon-period"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/formal/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 Number theory&ensp;·&ensp;Rational runners with adversarial starts<br>
 <a href="https://github.com/Myles-Math-Research/shifted-rational-runners"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/shifted-rational-runners/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/shifted-rational-runners/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Probability&ensp;·&ensp;Balanced one-bit reports preserve root information on four-state broadcast trees when direct votes fail and full observations succeed.<br>
 <a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/lean/Results.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 · 5 projects</summary>
+
 Combinatorics&ensp;·&ensp;Sum-Product Growth from Individual Degree Bounds<br>
 <a href="https://github.com/Myles-Math-Research/individual-degree-sum-product"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
-<details>
-<summary>2026 · 4 projects</summary>
 
 Graph theory · Combinatorics&ensp;·&ensp;Threshold Ramsey multiplicity for cycles versus cliques, with a sharp factorial lower bound and partial Lean verification.<br>
 <a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/lean/CycleClique.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>

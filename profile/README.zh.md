@@ -17,17 +17,20 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
 </picture>
 
+动力系统&ensp;·&ensp;浮体六边形的周期与边转角<br>
+<a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/formal/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 数论&ensp;·&ensp;分数速度跑者，删掉多少人才能改变最坏起点下的空隙？<br>
 <a href="https://github.com/Myles-Math-Research/shifted-rational-runners/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/shifted-rational-runners/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/shifted-rational-runners/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 概率论&ensp;·&ensp;只看到树的末层，每人只能答一位，怎样判断根部两枚硬币是否同面？<br>
 <a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/lean/Results.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 年 · 5 个项目</summary>
+
 组合数学&ensp;·&ensp;Individual degree sum product<br>
 <a href="https://github.com/Myles-Math-Research/individual-degree-sum-product"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
-<details>
-<summary>2026 年 · 4 个项目</summary>
 
 图论 · 组合数学&ensp;·&ensp;图论中的拉姆齐重数，少一个蓝团要多出多少红圈？<br>
 <a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/lean/CycleClique.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
