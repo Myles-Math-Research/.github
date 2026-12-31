@@ -7,7 +7,7 @@ Can I save a multiplication, or solve a puzzle in one fewer move? What interests
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:1b8add54a9f7660eb53461570f6a3e45:8166a0049c25f7421449bfd8f361ddc1 -->
+<!-- directory:26688f65df4064e416e8635606437d6e:fe669be5f0a98389a13332ef0bc69300 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-en-xs.svg#night">
@@ -51,14 +51,17 @@ Can the sumset and product set both stay small if each algebraic number has boun
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/geometry-en.svg" alt="Geometry">
 </picture>
 
+When points collide in three dimensions, do six extra tangent directions force the same local shape at every monomial point?<br>
+<a href="https://github.com/Myles-Math-Research/plucker-monomial-points"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/plucker-monomial-points/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/plucker-monomial-points/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 Must nearly optimal point patterns look locally like a golden lattice?<br>
 <a href="https://github.com/Myles-Math-Research/golden-dispersion"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/golden-dispersion/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/golden-dispersion/blob/main/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>Show 6 more</summary>
+
 With 13 distinct points in the plane, what’s the largest number of circles that each pass through exactly four of them?<br>
 <a href="https://github.com/Myles-Math-Research/four-point-circles-13"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>Show 5 more</summary>
 
 Why can every finite polygonal wire fall short in Buffon’s experiment?<br>
 <a href="https://github.com/Myles-Math-Research/buffon-wire"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/lean/WireAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
