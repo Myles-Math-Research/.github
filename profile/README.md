@@ -7,7 +7,7 @@ Can I save a multiplication, or solve a puzzle in one fewer move? What interests
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:7d6dc481770c5ec49dc5b203b3cd4da8:b891ed3f5dfafbf84b638bcb528ae6fe -->
+<!-- directory:1b8add54a9f7660eb53461570f6a3e45:8166a0049c25f7421449bfd8f361ddc1 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-en-xs.svg#night">
@@ -169,6 +169,20 @@ Can one bit from each leaf reveal whether the two coins at the root agree?<br>
 
 How long does a floating hexagon take to recover its shape, and how far does an edge turn?<br>
 <a href="https://github.com/Myles-Math-Research/floating-hexagon-period"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/formal/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-en.svg" alt="Analysis">
+</picture>
+
+The three-dimensional ball is a saddle for infinitely many complete sums of Dirichlet eigenvalues.<br>
+<a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles/blob/main/proof/Ball.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <!-- projects:auto:end -->
 

@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:7d6dc481770c5ec49dc5b203b3cd4da8:53bc07a93682807bdad495a05586b647 -->
+<!-- directory:1b8add54a9f7660eb53461570f6a3e45:274a6d48a88ea37871de029973840cd7 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-zh-xs.svg#night">
@@ -169,6 +169,20 @@
 
 浮体六边形恢复原来的形状要多久？这段时间里，一条边转过了多大的角度？<br>
 <a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/floating-hexagon-period/blob/main/formal/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/analysis-zh.svg" alt="数学分析">
+</picture>
+
+保持体积不变，把三维球稍微捏一下，前若干个振动频率的平方和能否有时变大，有时变小？<br>
+<a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/dirichlet-ball-saddles/blob/main/proof/Ball.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <!-- projects:auto:end -->
 
