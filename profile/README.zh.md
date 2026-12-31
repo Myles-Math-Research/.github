@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:22b404c7dacc9ae1022c4583cc9b088d:53bc07a93682807bdad495a05586b647 -->
+<!-- directory:7d6dc481770c5ec49dc5b203b3cd4da8:53bc07a93682807bdad495a05586b647 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-zh-xs.svg#night">

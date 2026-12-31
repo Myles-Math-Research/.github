@@ -7,7 +7,7 @@ Can I save a multiplication, or solve a puzzle in one fewer move? What interests
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:22b404c7dacc9ae1022c4583cc9b088d:b891ed3f5dfafbf84b638bcb528ae6fe -->
+<!-- directory:7d6dc481770c5ec49dc5b203b3cd4da8:b891ed3f5dfafbf84b638bcb528ae6fe -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-en-xs.svg#night">
