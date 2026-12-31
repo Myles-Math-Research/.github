@@ -17,14 +17,22 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
 </picture>
 
+图论 · 组合数学&ensp;·&ensp;图论中的拉姆齐重数，少一个蓝团要多出多少红圈？<br>
+<a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/lean/CycleClique.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 图论 · 组合数学&ensp;·&ensp;圈与团的 Ramsey 临界图染色计数<br>
 <a href="https://github.com/Myles-Math-Research/cycle-clique-critical/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-critical/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-critical/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 完全二部图删三条独立边的交叉数<br>
 <a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/M3.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 年 · 1 个项目</summary>
+
 完全二部图删去两条不共端点的边<br>
 <a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/M2.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+</details>
 
 <!-- projects:auto:end -->
 
