@@ -17,6 +17,9 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
 </picture>
 
+完全二部图删三条独立边的交叉数<br>
+<a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/M3.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 完全二部图删去两条不共端点的边<br>
 <a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/M2.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
