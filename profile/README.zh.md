@@ -107,14 +107,17 @@
 
 <!-- projects:auto:geometry:start -->
 
+弯铁丝过线，为什么有些长度下任何有限折线都达不到最优？<br>
+<a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/lean/WireAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 一千块相同的砖搭成桥，最多能伸出桌边多远？<br>
 <a href="https://github.com/Myles-Math-Research/block-overhang/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/block-overhang/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/block-overhang/blob/main/Overhang.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 年 · 3 个项目</summary>
+
 在六维空间里，要命中每个包含至少百分之一输入点的凸集，至少需要多少个点？<br>
 <a href="https://github.com/Myles-Math-Research/weak-epsilon-nets/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/weak-epsilon-nets/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/weak-epsilon-nets/blob/main/lean/Audit.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>2026 年 · 2 个项目</summary>
 
 非平面空间曲线上的有理距离<br>
 <a href="https://github.com/Myles-Math-Research/rational-distance-space-curves/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/rational-distance-space-curves/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/rational-distance-space-curves/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
