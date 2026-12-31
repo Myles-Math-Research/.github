@@ -107,14 +107,17 @@ With 13 distinct points in the plane, what’s the largest number of circles tha
 
 <!-- projects:auto:geometry:start -->
 
+How small can the largest empty rectangle be? Finite bounds and golden lattice limits for point configurations in a square.<br>
+<a href="https://github.com/Myles-Math-Research/golden-dispersion"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/golden-dispersion/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/golden-dispersion/blob/main/Verify.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 How should a wire be bent to hit parallel lines? Exact probabilities, optimal curves and the cost of using straight segments, with Lean 4 proofs.<br>
 <a href="https://github.com/Myles-Math-Research/buffon-wire"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/buffon-wire/blob/main/lean/WireAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 · 4 projects</summary>
+
 How far can a stack of equal blocks reach? A finite cube-root bound with coefficient 2.31 and a Lean proof.<br>
 <a href="https://github.com/Myles-Math-Research/block-overhang"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/block-overhang/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/block-overhang/blob/main/Overhang.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>2026 · 3 projects</summary>
 
 Quadratic lower bounds for weak epsilon-nets in six dimensions and improvements in higher dimensions<br>
 <a href="https://github.com/Myles-Math-Research/weak-epsilon-nets"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/weak-epsilon-nets/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/weak-epsilon-nets/blob/main/lean/Audit.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
