@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:71eddc947b8bc5af1a3a08341cd995dc:73d5f0f59104b7ef0500fe5e59f318ba -->
+<!-- directory:e67d543a9b88f237c5a14b00a0f14c5e:5916492c2f954d61bd60b908592097db -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-zh-xs.svg#night">
@@ -138,6 +138,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/probability-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/probability-zh.svg" alt="概率论">
 </picture>
+
+树根持续连通到无穷远一段时间后，能否在这段连通结束后立即反复断开和恢复？<br>
+<a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/lean/BoundedTree.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 时间还差一点才够走完四轮，随机决定等多久能让两个人更容易遇见吗？<br>
 <a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
