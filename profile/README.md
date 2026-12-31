@@ -7,7 +7,7 @@ Can I save a multiplication, or solve a puzzle in one fewer move? What interests
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:5893203675762a0d974112160ed85e70:d59f3f2528fd8f983a29fb81be6922fd -->
+<!-- directory:71eddc947b8bc5af1a3a08341cd995dc:580076d145e6245fe54b38037c94b7af -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-en-xs.svg#night">
@@ -138,6 +138,9 @@ How many runners with rational speeds must be removed to improve the gap under w
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/probability-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/probability-en.svg" alt="Probability">
 </picture>
+
+Can varying how long to wait help two people meet? Quadratic deadline bounds and the cost of fixed waiting in symmetric rendezvous, with Lean 4.<br>
+<a href="https://github.com/Myles-Math-Research/rendezvous-deadline"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Can one bit from each leaf reveal whether the two coins at the root agree?<br>
 <a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/lean/Results.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
