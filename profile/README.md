@@ -17,17 +17,20 @@ Can I save one multiplication in a matrix product, or one move in a puzzle? What
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/new-en.svg" alt="New projects">
 </picture>
 
+Combinatorics&ensp;·&ensp;Sum-Product Growth from Individual Degree Bounds<br>
+<a href="https://github.com/Myles-Math-Research/individual-degree-sum-product"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
 Graph theory · Combinatorics&ensp;·&ensp;Threshold Ramsey multiplicity for cycles versus cliques, with a sharp factorial lower bound and partial Lean verification.<br>
 <a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/lean/CycleClique.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Graph theory · Combinatorics&ensp;·&ensp;Classifying cycle–clique Ramsey critical colorings up to isomorphism, with sharp stability thresholds, exact counts and Lean proofs.<br>
 <a href="https://github.com/Myles-Math-Research/cycle-clique-critical"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-critical/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-critical/blob/main/lean/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<details>
+<summary>2026 · 2 projects</summary>
+
 Exact crossing numbers for odd-by-odd complete bipartite graphs after three independent edge deletions, with Lean proofs for polygonal drawings.<br>
 <a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-three-edges/blob/main/M3.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-<details>
-<summary>2026 · 1 project</summary>
 
 Two independent edges deleted from a complete bipartite graph<br>
 <a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bipartite-crossings-minus-two-edges/blob/main/M2.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
