@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:e67d543a9b88f237c5a14b00a0f14c5e:5916492c2f954d61bd60b908592097db -->
+<!-- directory:22b404c7dacc9ae1022c4583cc9b088d:53bc07a93682807bdad495a05586b647 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-zh-xs.svg#night">
@@ -139,14 +139,22 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/probability-zh.svg" alt="概率论">
 </picture>
 
+只见相对名次，何时值得冒险选人？<br>
+<a href="https://github.com/Myles-Math-Research/proportional-rank-selection/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/proportional-rank-selection/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/proportional-rank-selection/blob/main/lean/RankSelection.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 树根持续连通到无穷远一段时间后，能否在这段连通结束后立即反复断开和恢复？<br>
 <a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/bounded-tree-percolation/blob/main/lean/BoundedTree.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<details>
+<summary>展开其余 2 项</summary>
 
 时间还差一点才够走完四轮，随机决定等多久能让两个人更容易遇见吗？<br>
 <a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/rendezvous-deadline/blob/main/formal/Acceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 每个叶节点只能传回一位信息，怎样判断树根的两枚硬币是否同面？<br>
 <a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-state-tree-reconstruction/blob/main/lean/Results.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+</details>
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/dynamical-systems-zh-xs.svg#night">
