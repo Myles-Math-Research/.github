@@ -1,27 +1,27 @@
 {
-  "checked_on": "2026-12-30",
-  "distinct_svg_files": 35,
-  "eligible_public_projects": 6,
+  "checked_on": "2026-12-31",
+  "distinct_svg_files": 67,
+  "eligible_public_projects": 20,
   "invalid_or_missing_images": [],
   "language_mismatches": 0,
-  "next_review_from": "2027-01-27",
+  "next_review_from": "2027-01-28",
   "owner": "Myles-Math-Research",
   "profiles": {
     "en": {
-      "automatically_listed": 0,
+      "automatically_listed": 20,
       "links_outside_current_listing": 0,
-      "listed_projects": 6,
+      "listed_projects": 20,
       "missing_public_projects": [],
-      "referenced_svg_files": 19,
-      "sha256": "0e01a15053a8bedf45ea22d4b7ded8d1df185bf7df675fe45436666ee2ccc8b8"
+      "referenced_svg_files": 35,
+      "sha256": "198ff08f659bce35468ad181a09ba4a42e2637af14f7d93ce4a0450288162408"
     },
     "zh": {
-      "automatically_listed": 0,
+      "automatically_listed": 20,
       "links_outside_current_listing": 0,
-      "listed_projects": 6,
+      "listed_projects": 20,
       "missing_public_projects": [],
-      "referenced_svg_files": 19,
-      "sha256": "1adfd6b2ce0954477144a38814c238a808877685de0b169da9f0c3b9bef2710c"
+      "referenced_svg_files": 35,
+      "sha256": "be0f2329c0e3726c1194c136ea3cf0498d0dc966997aba30c5a0dbd106d781c8"
     }
   },
   "status": "ok",
