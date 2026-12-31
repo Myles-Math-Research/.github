@@ -83,6 +83,10 @@ With 13 distinct points in the plane, what’s the largest number of circles tha
 <a href="https://github.com/Myles-Math-Research/four-point-circles-13" title="Four-point circles among 13 points"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/manuscript/paper.pdf" title="Four-point circles among 13 points · PDF"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/four-point-circles-13/blob/main/real/CirclesRealProof.lean" title="Four-point circles among 13 points · Lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <!-- projects:auto:geometry:start -->
+
+Rectangles in convex lattice sets<br>
+<a href="https://github.com/Myles-Math-Research/convex-lattice-rectangles"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Math-Research/convex-lattice-rectangles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/convex-lattice-rectangles/blob/main/lean/Rectangles.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:geometry:end -->
 
 <!-- projects:auto:series:start -->
