@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:bd80e00b9016377955dbef3e6a0b20b2:c694c585a7be5cfb0740858c15aed528 -->
+<!-- directory:81c80f11522f37bb515a9659521f5ce1:642e7b3930cb2d7e0edad0762d437a56 -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/discrete-zh-xs.svg#night">
@@ -36,7 +36,7 @@
 <a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/cycle-clique-multiplicity/blob/main/lean/CycleClique.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 每个代数数的次数都有统一上界，和集与积集还能同时很小吗？<br>
-<a href="https://github.com/Myles-Math-Research/individual-degree-sum-product"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/individual-degree-sum-product/blob/main/lean/Check.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
 
@@ -98,7 +98,7 @@
 <a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/rank-41.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/matmul-4x4-rank-41/blob/main/lean/Lower41.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 只用五次乘法，多项式在两个端点能有多平坦？<br>
-<a href="https://github.com/Myles-Math-Research/mf01-five-products"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/paper/main.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/mf01-five-products/blob/main/lean/NLA/MF01/Bound224.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/auto/algorithms-zh-xs.svg#night">
@@ -112,7 +112,7 @@
 </picture>
 
 4×4 Loopover 不换手，最难的局面需要多少步？<br>
-<a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-nrg-4x4/blob/main/verification/Conclusion.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 把 5×5 Loopover 棋盘转置，为什么恰好需要 27 步？<br>
 <a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Math-Research/loopover-5x5/blob/main/verification/Products.lean"><img src="https://raw.githubusercontent.com/Myles-Math-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
